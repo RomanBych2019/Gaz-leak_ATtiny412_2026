@@ -2661,7 +2661,7 @@
 		)
 		(uuid "4c294f7e-cf58-4bd6-a747-f13ea6c27652")
 	)
-	(text "max 1.5A"
+	(text "max 1.2A"
 		(exclude_from_sim no)
 		(at 251.714 60.198 0)
 		(effects
@@ -2671,7 +2671,7 @@
 		)
 		(uuid "5a2ad467-f4ca-4312-853d-b282e5ccf24c")
 	)
-	(text "max 1.5A"
+	(text "max 1.2A"
 		(exclude_from_sim no)
 		(at 251.714 64.77 0)
 		(effects
@@ -4678,7 +4678,7 @@
 				)
 			)
 		)
-		(property "Value" "MBRA360"
+		(property "Value" "SK56"
 			(at 51.562 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
